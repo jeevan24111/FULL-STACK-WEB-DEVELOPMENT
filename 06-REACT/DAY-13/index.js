@@ -1,9 +1,9 @@
 import React from "react";
 import ReactDOM from "react-dom/client";
 import {BrowserRouter, Link, Route, Routes} from 'react-router';
-import Home from "./home";
-import Contact from "./contact";
-import About from "./about";
+import Home from "./src/Home";
+import Contact from "./src/Contact";
+import About from "./src/About";
 
 function App(){
     return(
@@ -15,9 +15,9 @@ function App(){
                 <Link to="/About">About</Link>  
             </nav>
           <Routes>
-            <Route path="/" element={<Home></Home>} ></Route>
-            <Route path="/contact" element={<Contact></Contact>}></Route>
-            <Route path="/About" element={<About></About>}></Route>
+            <Route path="/" element={<Home/>} ></Route>
+            <Route path="/Contact" element={<Contact/>}></Route>
+            <Route path="/About" element={<About/>}></Route>
           </Routes>
           </BrowserRouter>
         
